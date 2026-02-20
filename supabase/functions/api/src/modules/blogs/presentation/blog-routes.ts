@@ -24,7 +24,7 @@ function applyPagination<T>(items: T[], query: ListBlogsQuery): T[] {
 
 export function createBlogRouter(blogController: BlogController): Hono {
   const router = new Hono();
-  router.use("*", requireAuth());
+  // router.use("*", requireAuth());
 
   router.post("/", validateBody(createBlogBodySchema), async (context) => {
     const body = getValidatedBody<CreateBlogBody>(context);

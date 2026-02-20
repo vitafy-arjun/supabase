@@ -91,6 +91,10 @@ supabase link --project-ref <your-project-ref>
 
 ```bash
 supabase functions deploy api --no-verify-jwt
+
+or 
+
+supabase functions deploy api --project-ref anjksbatrzzwnovucsyb --no-verify-jwt --use-api 
 ```
 
 3. Invoke function:

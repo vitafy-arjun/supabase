@@ -30,7 +30,7 @@ function applyPagination<T>(items: T[], query: ListUsersQuery): T[] {
 
 export function createUserRouter(userController: UserController): Hono {
   const router = new Hono();
-  router.use("*", requireAuth());
+  // router.use("*", requireAuth());
 
   router.post("/", validateBody(createUserBodySchema), async (context) => {
     const body = getValidatedBody<CreateUserBody>(context);
